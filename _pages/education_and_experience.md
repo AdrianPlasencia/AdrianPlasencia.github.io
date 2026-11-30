@@ -91,7 +91,6 @@ permalink: /experience/
     <div class="card-body">
       <p class="card-text"><a href="https://qlab.pucp.edu.pe/">QLab – Pontificia Universidad Católica del Perú</a></p>
       <h5 class="card-title">Summer and Winter School</h5>
-      <p class="card-text"><a href="{{ '/files/education-and-experience/diplomados_adrian_plasencia.pdf' | relative_url }}">Transcript</a></p>
       <p class="card-text">Summer School 2026, Track: Economic Analysis and Data Science</p>
       <p class="card-text">Winter School 2025 and 2026</p>
     </div>
