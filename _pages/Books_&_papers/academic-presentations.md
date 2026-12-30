@@ -31,27 +31,12 @@ permalink: /research/academic-presentations/
     color: inherit;
   }
 
-  .cat {
-    display: inline-block;
-    font-size: 0.72em;
-    font-weight: 600;
-    letter-spacing: 0.02em;
-    color: #003d90;
-    background: rgba(0, 61, 144, 0.08);
-    border: 1px solid #003d90;
-    border-radius: 10px;
-    padding: 1px 8px;
-    margin-left: 6px;
-    vertical-align: 1px;
-    white-space: nowrap;
-  }
-
 </style>
 
 <div class="content-academic-presentations">
   <h2>Academic presentations</h2>
   <div class="presentation-item">
-    <p>Railway Investment and Economic Activity: Evidence from Historical Peru, 1840–1890 <span class="cat">Economic History</span></p>
+    <p>Railway Investment and Economic Activity: Evidence from Historical Peru, 1840–1890</p>
     <p><em>For the XIV Economics Students' Colloquium (2026)</em></p>
     <details>
       <summary>

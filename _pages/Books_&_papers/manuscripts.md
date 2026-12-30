@@ -14,32 +14,17 @@ permalink: /research/manuscripts/
     margin-top: 15px;
   }
 
-  .cat {
-    display: inline-block;
-    font-size: 0.72em;
-    font-weight: 600;
-    letter-spacing: 0.02em;
-    color: #003d90;
-    background: rgba(0, 61, 144, 0.08);
-    border: 1px solid #003d90;
-    border-radius: 10px;
-    padding: 1px 8px;
-    margin-left: 6px;
-    vertical-align: 1px;
-    white-space: nowrap;
-  }
-
 </style>
 
 {% include publications.html %}
 ## Working papers
 
 <ul>
-  <li>A Deadly Shock, a Sharp Reversal: COVID-19 Mortality Exposure and Real Household Income per Capita Growth across Peruvian Districts <span class="cat">Development Economics</span><br>
+  <li>COVID-19 Mortality Exposure and Household Income Growth: Evidence from Peruvian Districts, 2026<br>
   Luis Chirichigno and Adrián Plasencia.
     <details>
-      <summary>Abstract | Draft coming soon</summary>
-      We study how exposure to the COVID-19 mortality shock of 2020 was associated with real household income per capita growth across 1,874 Peruvian districts between 2018 and 2024, using excess-mortality and COVID-19-specific mortality measures interacted with year indicators in a district and year fixed-effects panel, with standard errors following a Conley spatial correction. Districts more exposed to mortality experienced significantly larger contractions in growth in 2020, followed by an almost symmetric positive differential in 2021 that leaves the cumulative effect statistically indistinguishable from zero; a positive differential persists thereafter, though its size and precision vary across mortality measures and spatial assumptions. The 2018 pre-treatment interaction is not distinguishable from zero once cross-district spatial dependence is accounted for, and the results are more consistent with the sharp contraction-rebound dynamics documented after modern health crises than with the persistent losses associated with financial and currency crises.
+      <summary>Abstract | <a style="color: #003d90" href="{{ '/files/books-and-papers/mortality_exposure_and_income_growth.pdf' | relative_url }}" target="_blank">Draft</a></summary>
+      We study how the association between district-level exposure to COVID-19 mortality in 2020 and real household income per capita growth evolved in Peru. The period of interest spans from 2018 to 2024. Our analysis uses a balanced panel of 1,874 districts. We present two mortality exposure measures. The first one uses the year-on-year variation in registered all-cause deaths between 2019 and 2020 (SINADEF). The second measure considers deaths that were officially attributed to COVID-19 (MINSA) in 2020. We estimate a continuous-treatment event study with two-way fixed effects and Conley spatial standard errors; their distance cutoff goes up to 500 km. Our estimations show that higher mortality exposure was associated with lower income growth in 2020, followed by a positive association in 2021. Its cumulative growth differential through 2021 is not statistically distinguishable from zero, under either measure. Furthermore, the 2024 MINSA coefficient is positive and statistically significant at 1% under every cutoff. Its cumulative differential through 2024 is statistically significant at 5% only for 0 and 50 km. The 2020 coefficients fall close to zero and are not statistically significant after accounting for baseline urbanization. This same pattern holds when the lagged controls are replaced by 2017 population and State Density Index values, interacted with year indicators. The positive 2018 SINADEF coefficient also raises concerns about pre-pandemic differences. Overall, our estimations should be interpreted as conditional associations rather than causal effects. They do not establish whether income levels returned to their pre-pandemic trajectories.
     </details>
   </li>
 </ul>
