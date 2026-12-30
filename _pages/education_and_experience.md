@@ -86,10 +86,21 @@ permalink: /experience/
 
   <div class="card">
     <div class="card-header">
-      <img draggable="false" src="{{ '/assets/img/institutions/qlab_logo.png' | relative_url }}" alt="QLab Logo">
+      <img draggable="false" src="{{ '/assets/img/institutions/finlab_logo.png' | relative_url }}" alt="Fin-Lab Logo">
     </div>
     <div class="card-body">
-      <p class="card-text"><a href="https://qlab.pucp.edu.pe/">QLab – Pontificia Universidad Católica del Perú</a></p>
+      <p class="card-text"><a href="https://laboratoriosdeinnovacion.pucp.edu.pe/laboratorios/laboratorio-de-innovacion-en-finanzas-fin-lab">Fin-Lab, Pontificia Universidad Católica del Perú</a></p>
+      <h5 class="card-title">Summer School</h5>
+      <p class="card-text">Summer School 2027, Track: Machine Learning and Advanced NLP</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <img draggable="false" src="{{ '/assets/img/institutions/qlab_logo.png' | relative_url }}" alt="Q-Lab Logo">
+    </div>
+    <div class="card-body">
+      <p class="card-text"><a href="https://qlab.pucp.edu.pe/">Q-Lab, Pontificia Universidad Católica del Perú</a></p>
       <h5 class="card-title">Summer and Winter School</h5>
       <p class="card-text">Summer School 2026, Track: Economic Analysis and Data Science</p>
       <p class="card-text">Winter School 2025 and 2026</p>
